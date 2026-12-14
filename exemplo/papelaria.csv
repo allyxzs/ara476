@@ -1,0 +1,11 @@
+mes,produto,quantidade,preco,desconto_pct
+jan,caneta,10,2.50,0
+jan,caderno,5,20.00,10
+fev,caneta,20,2.50,0
+fev,caderno,8,20.00,5
+mar,caneta,30,3.00,0
+mar,caderno,12,22.00,
+abr,lapis,40,1.50,0
+abr,lapis,40,1.50,0
+mai,regua,1000,4.00,0
+jun,regua,15,4.00,20
