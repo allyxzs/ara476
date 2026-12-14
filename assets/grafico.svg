@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Histograma de quantidade">
+<defs><pattern id="quadricula" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#b9cfe0" stroke-width="0.7"/></pattern></defs>
+<rect width="820" height="460" fill="#fdf6dd"/>
+<rect width="820" height="460" fill="url(#quadricula)"/>
+<line x1="84" y1="0" x2="84" y2="460" stroke="#d96a5f" stroke-width="2"/>
+<circle cx="42" cy="70" r="13" fill="#f3e9c8" stroke="#c9b98a"/>
+<circle cx="42" cy="230" r="13" fill="#f3e9c8" stroke="#c9b98a"/>
+<circle cx="42" cy="390" r="13" fill="#f3e9c8" stroke="#c9b98a"/>
+<rect x="84" y="14" width="700" height="34" fill="#e8c98a" stroke="#b98d4f"/>
+<line x1="84" y1="14" x2="84" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="104" y1="14" x2="104" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="124" y1="14" x2="124" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="144" y1="14" x2="144" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="164" y1="14" x2="164" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="184" y1="14" x2="184" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="184" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">1</text>
+<line x1="204" y1="14" x2="204" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="224" y1="14" x2="224" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="244" y1="14" x2="244" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="264" y1="14" x2="264" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="284" y1="14" x2="284" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="284" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">2</text>
+<line x1="304" y1="14" x2="304" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="324" y1="14" x2="324" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="344" y1="14" x2="344" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="364" y1="14" x2="364" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="384" y1="14" x2="384" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="384" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">3</text>
+<line x1="404" y1="14" x2="404" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="424" y1="14" x2="424" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="444" y1="14" x2="444" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="464" y1="14" x2="464" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="484" y1="14" x2="484" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="484" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">4</text>
+<line x1="504" y1="14" x2="504" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="524" y1="14" x2="524" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="544" y1="14" x2="544" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="564" y1="14" x2="564" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="584" y1="14" x2="584" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="584" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">5</text>
+<line x1="604" y1="14" x2="604" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="624" y1="14" x2="624" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="644" y1="14" x2="644" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="664" y1="14" x2="664" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="684" y1="14" x2="684" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="684" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">6</text>
+<line x1="704" y1="14" x2="704" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="724" y1="14" x2="724" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="744" y1="14" x2="744" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="764" y1="14" x2="764" y2="21" stroke="#7a5a2e" stroke-width="1.4"/>
+<line x1="784" y1="14" x2="784" y2="30" stroke="#7a5a2e" stroke-width="1.4"/>
+<text x="784" y="44" font-family="monospace" font-size="11" fill="#7a5a2e" text-anchor="middle">7</text>
+<text x="110" y="84" font-family="Georgia,serif" font-size="25" fill="#24406e">ARA 476 · Analista CSV</text><text x="110" y="104" font-family="Georgia,serif" font-size="15" font-style="italic" fill="#5a4a2a">histograma de quantidade — 10 linhas, 1 nulo(s), 2 outlier(s)</text>
+<line x1="110" y1="360" x2="730" y2="360" stroke="#24406e" stroke-width="2.4"/>
+<line x1="110" y1="110" x2="110" y2="360" stroke="#24406e" stroke-width="2.4"/>
+<rect x="114.0" y="110.0" width="69.5" height="250.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="148.8" y="104.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">9</text><text x="148.8" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">5</text>
+<rect x="191.5" y="360.0" width="69.5" height="0.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="226.2" y="354.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">0</text><text x="226.2" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">129.4</text>
+<rect x="269.0" y="360.0" width="69.5" height="0.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="303.8" y="354.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">0</text><text x="303.8" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">253.8</text>
+<rect x="346.5" y="360.0" width="69.5" height="0.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="381.2" y="354.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">0</text><text x="381.2" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">378.1</text>
+<rect x="424.0" y="360.0" width="69.5" height="0.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="458.8" y="354.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">0</text><text x="458.8" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">502.5</text>
+<rect x="501.5" y="360.0" width="69.5" height="0.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="536.2" y="354.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">0</text><text x="536.2" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">626.9</text>
+<rect x="579.0" y="360.0" width="69.5" height="0.0" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="613.8" y="354.0" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">0</text><text x="613.8" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">751.2</text>
+<rect x="656.5" y="332.2" width="69.5" height="27.8" fill="#7fa8c9" fill-opacity="0.75" stroke="#24406e" stroke-width="1.6"/><text x="691.2" y="326.2" font-family="monospace" font-size="14" fill="#24406e" text-anchor="middle">1</text><text x="691.2" y="380" font-family="monospace" font-size="11" fill="#5a4a2a" text-anchor="middle">875.6</text>
+<g transform="rotate(-32 730 400)"><rect x="660" y="388" width="130" height="17" fill="#e0a32e" stroke="#9c6f14"/><rect x="660" y="388" width="16" height="17" fill="#d96a5f" stroke="#9c6f14"/><polygon points="790,388 822,396.5 790,405" fill="#f0d9a8" stroke="#9c6f14"/><polygon points="810,393.5 822,396.5 810,399.5" fill="#333"/></g>
+<text x="110" y="428" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#b3312a">conferir: linha 9 tem 1000 — fora das cercas do IQR!</text>
+</svg>
